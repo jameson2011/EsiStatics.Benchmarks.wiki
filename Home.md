@@ -1,5 +1,5 @@
 
-* [FindRouteBenchmark](Benchmarks/EsiStatics.Benchmarks.FindRouteBenchmark-report-github.md)
+* [FindRouteBenchmark](Benchmarks/EsiStatics.Benchmarks.FindRouteBenchmark-report-github)
 * [SolarsSystemFinderBenchmark](Benchmarks/EsiStatics.Benchmarks.SolarsSystemFinderBenchmark-report-github.md)
 * [SolarSystemCelestialDistancesBenchmark](Benchmarks/EsiStatics.Benchmarks.SolarSystemCelestialDistancesBenchmark-report-github.md)
 * [SolarSystemDeepGetBenchmark](Benchmarks/EsiStatics.Benchmarks.SolarSystemDeepGetBenchmark-report-github.md)
