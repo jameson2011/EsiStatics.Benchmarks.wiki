@@ -1,6 +1,6 @@
 * [FindRouteBenchmark](EsiStatics.Benchmarks.FindRouteBenchmark-report-github.md)
 
-* [RegionFinderBenchmark](EsiStatics.Benchmarks.RegionFinderBenchmark-report-github.md)
+* [RegionFinderBenchmark](EsiStatics.Benchmarks.RegionFinderBenchmark-report-github)
 * [SolarsSystemFinderBenchmark](EsiStatics.Benchmarks.SolarsSystemFinderBenchmark-report-github.md)
  
 * [SolarSystemCelestialDistancesBenchmark](EsiStatics.Benchmarks.SolarSystemCelestialDistancesBenchmark-report-github.md)
