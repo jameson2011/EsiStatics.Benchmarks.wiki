@@ -1,20 +1,19 @@
 ``` ini
 
-BenchmarkDotNet=v0.11.5, OS=Windows 10.0.17134.706 (1803/April2018Update/Redstone4)
-Intel Core i7-7700HQ CPU 2.80GHz (Kaby Lake), 1 CPU, 8 logical and 4 physical cores
-Frequency=2742194 Hz, Resolution=364.6715 ns, Timer=TSC
-.NET Core SDK=2.2.105
-  [Host]     : .NET Core 2.2.3 (CoreCLR 4.6.27414.05, CoreFX 4.6.27414.05), 64bit RyuJIT DEBUG  [AttachedDebugger]
-  Job-GYQSZG : .NET Core 2.2.3 (CoreCLR 4.6.27414.05, CoreFX 4.6.27414.05), 64bit RyuJIT
+BenchmarkDotNet=v0.11.5, OS=Windows 10.0.14393.3930 (1607/AnniversaryUpdate/Redstone1), VM=Hyper-V
+Intel Xeon CPU E5-2673 v4 2.30GHz, 1 CPU, 4 logical and 2 physical cores
+.NET Core SDK=3.1.402
+  [Host]     : .NET Core 2.1.22 (CoreCLR 4.6.29220.03, CoreFX 4.6.29220.01), 64bit RyuJIT DEBUG
+  Job-GSSDPW : .NET Core 2.1.22 (CoreCLR 4.6.29220.03, CoreFX 4.6.29220.01), 64bit RyuJIT
 
 Runtime=Core  Server=True  InvocationCount=1  
 UnrollFactor=1  
 
 ```
-|               Method | SolarSystemName |     Mean |    Error |    StdDev |       Min |       Q1 |       Q3 |        Max | Rank | Gen 0 | Gen 1 | Gen 2 | Allocated |
-|--------------------- |---------------- |---------:|---------:|----------:|----------:|---------:|---------:|-----------:|-----:|------:|------:|------:|----------:|
-| **GetCelestialDistance** |         **Adirain** | **758.7 us** | **48.19 us** | **139.82 us** | **541.90 us** | **640.7 us** | **865.7 us** | **1,139.6 us** |    **3** |     **-** |     **-** |     **-** |  **53.26 KB** |
-| **GetCelestialDistance** |          **Avenod** | **838.8 us** | **39.54 us** | **115.34 us** | **586.39 us** | **770.2 us** | **907.3 us** | **1,112.2 us** |    **4** |     **-** |     **-** |     **-** |  **74.03 KB** |
-| **GetCelestialDistance** |           **Heild** | **856.6 us** | **65.35 us** | **187.51 us** | **536.80 us** | **714.4 us** | **975.9 us** | **1,373.0 us** |    **4** |     **-** |     **-** |     **-** |  **72.48 KB** |
-| **GetCelestialDistance** |            **Jita** | **360.4 us** | **25.21 us** |  **72.33 us** | **229.01 us** | **305.6 us** | **403.3 us** |   **541.2 us** |    **2** |     **-** |     **-** |     **-** |  **50.38 KB** |
-| **GetCelestialDistance** |           **Thera** | **130.8 us** | **10.80 us** |  **29.76 us** |  **82.05 us** | **106.5 us** | **149.3 us** |   **230.8 us** |    **1** |     **-** |     **-** |     **-** |  **18.77 KB** |
+|               Method | SolarSystemName |       Mean |    Error |    StdDev |     Median |        Min |         Q1 |         Q3 |        Max | Rank | Gen 0 | Gen 1 | Gen 2 | Allocated |
+|--------------------- |---------------- |-----------:|---------:|----------:|-----------:|-----------:|-----------:|-----------:|-----------:|-----:|------:|------:|------:|----------:|
+| **GetCelestialDistance** |         **Adirain** | **1,328.6 us** | **68.10 us** | **196.50 us** | **1,303.6 us** | **1,026.2 us** | **1,177.4 us** | **1,455.7 us** | **1,787.5 us** |    **3** |     **-** |     **-** |     **-** |  **57.97 KB** |
+| **GetCelestialDistance** |          **Avenod** | **1,372.0 us** | **56.65 us** | **159.79 us** | **1,322.8 us** | **1,141.5 us** | **1,262.3 us** | **1,465.3 us** | **1,853.9 us** |    **3** |     **-** |     **-** |     **-** |  **80.47 KB** |
+| **GetCelestialDistance** |           **Heild** | **1,382.5 us** | **77.60 us** | **216.31 us** | **1,311.2 us** | **1,114.9 us** | **1,238.2 us** | **1,491.2 us** | **1,959.4 us** |    **3** |     **-** |     **-** |     **-** |  **80.04 KB** |
+| **GetCelestialDistance** |            **Jita** |   **763.8 us** | **38.87 us** | **112.77 us** |   **727.6 us** |   **593.1 us** |   **670.9 us** |   **854.0 us** | **1,065.3 us** |    **2** |     **-** |     **-** |     **-** |  **59.55 KB** |
+| **GetCelestialDistance** |           **Thera** |   **437.4 us** | **30.34 us** |  **88.51 us** |   **400.8 us** |   **331.1 us** |   **371.1 us** |   **506.4 us** |   **682.9 us** |    **1** |     **-** |     **-** |     **-** |  **24.27 KB** |

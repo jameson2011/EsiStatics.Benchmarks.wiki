@@ -1,33 +1,31 @@
 ``` ini
 
-BenchmarkDotNet=v0.11.5, OS=Windows 10.0.17134.706 (1803/April2018Update/Redstone4)
-Intel Core i7-7700HQ CPU 2.80GHz (Kaby Lake), 1 CPU, 8 logical and 4 physical cores
-Frequency=2742194 Hz, Resolution=364.6715 ns, Timer=TSC
-.NET Core SDK=2.2.105
-  [Host]     : .NET Core 2.2.3 (CoreCLR 4.6.27414.05, CoreFX 4.6.27414.05), 64bit RyuJIT DEBUG  [AttachedDebugger]
-  Job-GYQSZG : .NET Core 2.2.3 (CoreCLR 4.6.27414.05, CoreFX 4.6.27414.05), 64bit RyuJIT
+BenchmarkDotNet=v0.11.5, OS=Windows 10.0.14393.3930 (1607/AnniversaryUpdate/Redstone1), VM=Hyper-V
+Intel Xeon CPU E5-2673 v4 2.30GHz, 1 CPU, 4 logical and 2 physical cores
+.NET Core SDK=3.1.402
+  [Host]     : .NET Core 2.1.22 (CoreCLR 4.6.29220.03, CoreFX 4.6.29220.01), 64bit RyuJIT DEBUG
+  Job-XHGWVY : .NET Core 2.1.22 (CoreCLR 4.6.29220.03, CoreFX 4.6.29220.01), 64bit RyuJIT
 
-Runtime=Core  Server=True  InvocationCount=1  
-UnrollFactor=1  
+Runtime=Core  Server=True  
 
 ```
-|             Method | SolarSystemName |      Mean |     Error |     StdDev |       Min |        Q1 |        Q3 |         Max | Rank | Gen 0 | Gen 1 | Gen 2 | Allocated |
-|------------------- |---------------- |----------:|----------:|-----------:|----------:|----------:|----------:|------------:|-----:|------:|------:|------:|----------:|
-|    **FindSolarSystem** |          **0OYZ-G** |  **33.06 us** |  **2.212 us** |   **6.346 us** |  **21.52 us** |  **28.44 us** |  **36.47 us** |    **48.14 us** |    **1** |     **-** |     **-** |     **-** |   **1.91 KB** |
-| SearchSolarSystems |          0OYZ-G |  40.28 us |  3.130 us |   8.930 us |  28.08 us |  32.82 us |  45.22 us |    67.10 us |    2 |     - |     - |     - |   4.93 KB |
-|    **FindSolarSystem** |          **QX-LIJ** |  **30.03 us** |  **2.300 us** |   **6.524 us** |  **21.15 us** |  **24.43 us** |  **34.10 us** |    **48.87 us** |    **1** |     **-** |     **-** |     **-** |    **1.8 KB** |
-| SearchSolarSystems |          QX-LIJ |  69.42 us |  5.833 us |  17.016 us |  46.31 us |  55.07 us |  80.59 us |   117.06 us |    5 |     - |     - |     - |  13.34 KB |
-|    **FindSolarSystem** |         **adirain** |  **34.17 us** |  **2.836 us** |   **7.811 us** |  **22.61 us** |  **28.99 us** |  **38.47 us** |    **54.70 us** |    **1** |     **-** |     **-** |     **-** |   **2.38 KB** |
-| SearchSolarSystems |         adirain | 675.23 us | 55.754 us | 157.254 us | 509.81 us | 536.43 us | 779.85 us | 1,211.80 us |   10 |     - |     - |     - | 181.26 KB |
-|    **FindSolarSystem** |          **avenod** |  **31.42 us** |  **2.426 us** |   **6.802 us** |  **21.52 us** |  **25.89 us** |  **34.64 us** |    **52.88 us** |    **1** |     **-** |     **-** |     **-** |   **2.38 KB** |
-| SearchSolarSystems |          avenod |  81.92 us |  6.531 us |  18.422 us |  56.52 us |  66.73 us |  91.17 us |   132.74 us |    7 |     - |     - |     - |  20.74 KB |
-|    **FindSolarSystem** |         **deepari** |  **32.73 us** |  **2.272 us** |   **6.220 us** |  **22.97 us** |  **27.72 us** |  **36.47 us** |    **51.78 us** |    **1** |     **-** |     **-** |     **-** |   **2.07 KB** |
-| SearchSolarSystems |         deepari | 126.70 us |  9.305 us |  26.547 us |  79.86 us | 110.13 us | 142.22 us |   192.91 us |    8 |     - |     - |     - |  31.02 KB |
-|    **FindSolarSystem** |           **heild** |  **34.27 us** |  **2.759 us** |   **7.646 us** |  **21.88 us** |  **29.17 us** |  **38.29 us** |    **55.43 us** |    **1** |     **-** |     **-** |     **-** |   **2.41 KB** |
-| SearchSolarSystems |           heild | 228.98 us | 18.696 us |  54.240 us | 150.61 us | 185.44 us | 262.93 us |   373.06 us |    9 |     - |     - |     - |  61.33 KB |
-|    **FindSolarSystem** |            **jita** |  **33.73 us** |  **2.802 us** |   **7.948 us** |  **21.15 us** |  **28.08 us** |  **37.93 us** |    **55.79 us** |    **1** |     **-** |     **-** |     **-** |   **2.09 KB** |
-| SearchSolarSystems |            jita |  74.34 us |  5.768 us |  16.456 us |  50.32 us |  60.90 us |  83.87 us |   124.35 us |    6 |     - |     - |     - |  16.36 KB |
-|    **FindSolarSystem** |         **tsuguwa** |  **33.03 us** |  **2.939 us** |   **8.191 us** |  **21.88 us** |  **25.89 us** |  **36.83 us** |    **57.25 us** |    **1** |     **-** |     **-** |     **-** |   **2.17 KB** |
-| SearchSolarSystems |         tsuguwa |  54.55 us |  3.828 us |  10.920 us |  41.21 us |  44.49 us |  62.36 us |    83.87 us |    3 |     - |     - |     - |  10.72 KB |
-|    **FindSolarSystem** |          **zemalu** |  **31.97 us** |  **2.415 us** |   **6.773 us** |  **21.52 us** |  **26.99 us** |  **36.10 us** |    **50.32 us** |    **1** |     **-** |     **-** |     **-** |   **2.11 KB** |
-| SearchSolarSystems |          zemalu |  60.89 us |  5.640 us |  15.816 us |  40.84 us |  47.77 us |  70.02 us |   114.51 us |    4 |     - |     - |     - |   11.3 KB |
+|             Method | SolarSystemName |       Mean |      Error |     StdDev |     Median |        Min |         Q1 |         Q3 |        Max | Rank |  Gen 0 | Gen 1 | Gen 2 | Allocated |
+|------------------- |---------------- |-----------:|-----------:|-----------:|-----------:|-----------:|-----------:|-----------:|-----------:|-----:|-------:|------:|------:|----------:|
+|    **FindSolarSystem** |          **0OYZ-G** |   **6.146 us** |  **0.1621 us** |  **0.4779 us** |   **5.957 us** |   **5.401 us** |   **5.801 us** |   **6.455 us** |   **7.330 us** |    **2** | **0.0076** |     **-** |     **-** |    **1.9 KB** |
+| SearchSolarSystems |          0OYZ-G |  16.621 us |  0.3304 us |  0.8647 us |  16.363 us |  15.160 us |  15.882 us |  17.225 us |  18.536 us |    5 |      - |     - |     - |   4.92 KB |
+|    **FindSolarSystem** |          **QX-LIJ** |   **5.704 us** |  **0.1134 us** |  **0.1514 us** |   **5.709 us** |   **5.341 us** |   **5.623 us** |   **5.810 us** |   **5.993 us** |    **1** |      **-** |     **-** |     **-** |   **1.79 KB** |
+| SearchSolarSystems |          QX-LIJ |  43.502 us |  0.8318 us |  0.9579 us |  43.806 us |  41.696 us |  42.935 us |  43.988 us |  45.280 us |    7 |      - |     - |     - |  13.36 KB |
+|    **FindSolarSystem** |         **adirain** |   **6.624 us** |  **0.1838 us** |  **0.5419 us** |   **6.491 us** |   **5.764 us** |   **6.170 us** |   **7.076 us** |   **7.907 us** |    **3** | **0.0076** |     **-** |     **-** |   **2.36 KB** |
+| SearchSolarSystems |         adirain | 888.960 us | 17.2572 us | 24.7498 us | 888.425 us | 844.176 us | 870.710 us | 906.536 us | 940.893 us |   12 |      - |     - |     - | 182.91 KB |
+|    **FindSolarSystem** |          **avenod** |   **6.161 us** |  **0.1222 us** |  **0.2732 us** |   **6.120 us** |   **5.699 us** |   **5.927 us** |   **6.378 us** |   **6.979 us** |    **2** | **0.0076** |     **-** |     **-** |   **2.37 KB** |
+| SearchSolarSystems |          avenod |  61.801 us |  1.2544 us |  3.3483 us |  61.218 us |  56.651 us |  59.382 us |  63.754 us |  72.581 us |    9 |      - |     - |     - |  20.79 KB |
+|    **FindSolarSystem** |         **deepari** |   **6.059 us** |  **0.1207 us** |  **0.3180 us** |   **6.027 us** |   **5.559 us** |   **5.827 us** |   **6.288 us** |   **6.825 us** |    **2** | **0.0076** |     **-** |     **-** |   **2.05 KB** |
+| SearchSolarSystems |         deepari | 130.706 us |  5.9673 us | 17.5947 us | 133.379 us | 101.002 us | 111.457 us | 144.241 us | 167.166 us |   10 | 0.1221 |     - |     - |  31.09 KB |
+|    **FindSolarSystem** |           **heild** |   **5.929 us** |  **0.1259 us** |  **0.3674 us** |   **5.851 us** |   **5.316 us** |   **5.637 us** |   **6.227 us** |   **6.855 us** |    **2** |      **-** |     **-** |     **-** |    **2.4 KB** |
+| SearchSolarSystems |           heild | 218.925 us |  4.2562 us |  5.8259 us | 218.422 us | 206.403 us | 214.275 us | 224.586 us | 230.064 us |   11 | 0.2441 |     - |     - |  61.49 KB |
+|    **FindSolarSystem** |            **jita** |   **5.603 us** |  **0.1103 us** |  **0.1651 us** |   **5.603 us** |   **5.276 us** |   **5.493 us** |   **5.706 us** |   **5.938 us** |    **1** | **0.0076** |     **-** |     **-** |   **2.07 KB** |
+| SearchSolarSystems |            jita |  52.226 us |  1.1820 us |  3.4667 us |  51.438 us |  46.524 us |  49.503 us |  55.266 us |  60.267 us |    8 | 0.0610 |     - |     - |  16.39 KB |
+|    **FindSolarSystem** |         **tsuguwa** |   **7.049 us** |  **0.2497 us** |  **0.7204 us** |   **7.081 us** |   **5.642 us** |   **6.535 us** |   **7.544 us** |   **8.964 us** |    **4** | **0.0076** |     **-** |     **-** |   **2.16 KB** |
+| SearchSolarSystems |         tsuguwa |  36.943 us |  0.8708 us |  2.5264 us |  36.603 us |  31.757 us |  35.145 us |  38.571 us |  43.511 us |    6 |      - |     - |     - |  10.73 KB |
+|    **FindSolarSystem** |          **zemalu** |   **6.730 us** |  **0.2663 us** |  **0.7851 us** |   **6.543 us** |   **5.419 us** |   **6.086 us** |   **7.342 us** |   **8.473 us** |    **3** |      **-** |     **-** |     **-** |   **2.09 KB** |
+| SearchSolarSystems |          zemalu |  36.983 us |  0.9936 us |  2.8827 us |  36.354 us |  33.306 us |  34.716 us |  38.070 us |  45.041 us |    6 |      - |     - |     - |  11.32 KB |
